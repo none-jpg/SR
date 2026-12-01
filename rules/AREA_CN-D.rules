@@ -2046,7 +2046,6 @@ DOMAIN-SUFFIX,downyi.com
 DOMAIN-SUFFIX,duoyi.com
 DOMAIN-SUFFIX,ygduoyi.com
 DOMAIN-SUFFIX,guazi.com
-DOMAIN-SUFFIX,123juzi.com
 DOMAIN-SUFFIX,itjuzi.com
 DOMAIN-SUFFIX,z28j.com
 DOMAIN-SUFFIX,zbj.com
@@ -2597,6 +2596,7 @@ DOMAIN-SUFFIX,cztvcdn.com
 DOMAIN-SUFFIX,ctxcdn.com
 DOMAIN-SUFFIX,100ycdn.com
 DOMAIN-SUFFIX,1ycdn.com
+DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,tiancitycdn.com
 DOMAIN-SUFFIX,xycdn.com
 DOMAIN-SUFFIX,dxycdn.com
@@ -3621,6 +3621,7 @@ DOMAIN-SUFFIX,jtfulfillment.com
 DOMAIN-SUFFIX,ziroomapartment.com
 DOMAIN-SUFFIX,steamcontent.com
 DOMAIN-SUFFIX,alibabausercontent.com
+DOMAIN-SUFFIX,giteeusercontent.com
 DOMAIN-SUFFIX,steamusercontent.com
 DOMAIN-SUFFIX,ifanrusercontent.com
 DOMAIN-SUFFIX,baiducontent.com
@@ -4510,7 +4511,6 @@ DOMAIN-SUFFIX,huangyuhui.net
 DOMAIN-SUFFIX,getui.net
 DOMAIN-SUFFIX,guazi.net
 DOMAIN-SUFFIX,youxihezi.net
-DOMAIN-SUFFIX,123juzi.net
 DOMAIN-SUFFIX,chaojituzi.net
 DOMAIN-SUFFIX,ytokj.net
 DOMAIN-SUFFIX,gmoj.net
@@ -4734,6 +4734,7 @@ DOMAIN-SUFFIX,azz.net
 DOMAIN-SUFFIX,netzz.net
 DOMAIN-SUFFIX,wss.pet
 DOMAIN-SUFFIX,liblib.art
+DOMAIN-SUFFIX,workbuddy.host
 DOMAIN-SUFFIX,baidu
 DOMAIN-SUFFIX,sohu
 DOMAIN-SUFFIX,tool.lu

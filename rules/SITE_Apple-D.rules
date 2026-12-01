@@ -1447,10 +1447,8 @@ DOMAIN-SUFFIX,ubnw.net
 DOMAIN-SUFFIX,icloudbox.net
 DOMAIN-SUFFIX,icloudpay.net
 DOMAIN-SUFFIX,macruby.net
-DOMAIN-SUFFIX,store.apple.com.edgekey.net
-DOMAIN,lookup-api.apple.com.edgekey.net
-DOMAIN-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net
-DOMAIN-SUFFIX,www.apple.com.edgekey.net
+DOMAIN-SUFFIX,icloud.com.edgekey.net
+DOMAIN-SUFFIX,apple.com.edgekey.net
 DOMAIN-SUFFIX,itunes.com.edgekey.net
 DOMAIN-SUFFIX,bookonsky.net
 DOMAIN-SUFFIX,burstly.net
