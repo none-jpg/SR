@@ -34,6 +34,7 @@ dot.pub
 .dongjiao.cc
 .weico.cc
 .sq.cc
+.gzmtr.cc
 .fresh-ideas.cc
 .megawords.cc
 .t00ls.cc
@@ -177,6 +178,7 @@ kms.03k.org
 .cf-ns.tech
 .saasops.tech
 .xet.tech
+.qifu.tech
 .xn--io0a7i
 .tidb.ai
 .dui.ai
@@ -382,6 +384,7 @@ izattime.qcomgeo2.com
 .95015.com
 .115.com
 .x315.com
+.ku25.com
 .35.com
 .123245.com
 .2345.com
@@ -546,6 +549,7 @@ izattime.qcomgeo2.com
 .uuu9.com
 .13a.com
 .kuaaa.com
+.coocaa.com
 .cheaa.com
 .steam.clngaa.com
 .saayaa.com
@@ -730,6 +734,7 @@ cn.download.nvidia.com
 .toodaylab.com
 .inftab.com
 .infinitynewtab.com
+.dxsbb.com
 .ccb.com
 .whccb.com
 .jlc-pcb.com
@@ -839,6 +844,7 @@ cn.download.nvidia.com
 .hnxzctec.com
 .zzdtec.com
 .xafc.com
+.mucfc.com
 .pddugc.com
 .scgchc.com
 .wch-ic.com
@@ -928,6 +934,7 @@ cn.download.nvidia.com
 .igwfmc.com
 .anvnjmc.com
 .redenmc.com
+.shenzhenmc.com
 .jlc-cnc.com
 .jlccnc.com
 .alibaba-inc.com
@@ -1008,6 +1015,7 @@ cn.download.nvidia.com
 .hotread.com
 .frp-mad.com
 .heytapdownload.com
+.7road.com
 .thinkpad.com
 .116cd.com
 .51ccd.com
@@ -1020,6 +1028,7 @@ cn.download.nvidia.com
 .sipeed.com
 .cm.steampowered.com
 .edge-byted.com
+.meizgd.com
 .zhuihd.com
 .yhd.com
 .frp-bid.com
@@ -1093,6 +1102,7 @@ cn.download.nvidia.com
 .115cloud.com
 .alibabacloud.com
 .kaijiacloud.com
+.meiqiacloud.com
 .tidbcloud.com
 .obriccloud.com
 .jdcloud.com
@@ -1108,6 +1118,7 @@ cn.download.nvidia.com
 .fengkongcloud.com
 .huaweicloud.com
 .hicloud.com
+.delicloud.com
 .unicloud.com
 .dbankcloud.com
 .chinamcloud.com
@@ -1159,6 +1170,7 @@ cn.download.nvidia.com
 .hprtupgrade.com
 .aocde.com
 .thinkerride.com
+.53inside.com
 .wiwide.com
 .gaode.com
 .ybccode.com
@@ -1230,6 +1242,7 @@ cn.download.nvidia.com
 .izuche.com
 .wkzuche.com
 .baihe.com
+.vipbaihe.com
 .taihe.com
 .accxiaoheihe.com
 .jiasu.bohe.com
@@ -1273,6 +1286,7 @@ cn.download.nvidia.com
 .qianxueyunke.com
 .zhixingyunke.com
 .moke.com
+.360shuke.com
 .anjuke.com
 .le.com
 .kujiale.com
@@ -1299,6 +1313,7 @@ cn.download.nvidia.com
 .zmzfile.com
 .jzagile.com
 .worktile.com
+.huanle.com
 .51sole.com
 .nfpeople.com
 .dgtle.com
@@ -1314,9 +1329,11 @@ cn.download.nvidia.com
 .biligame.com
 .aamgame.com
 .3dmgame.com
+.lovengame.com
 .herogame.com
 .lenovogame.com
 .vpgame.com
+.ztgame.com
 .qugame.com
 .longtugame.com
 .9xgame.com
@@ -1392,6 +1409,7 @@ media.cdn.queniuqe.com
 .shimonote.com
 .rnote.com
 .duote.com
+.casarte.com
 .cvte.com
 .72byte.com
 .chinabyte.com
@@ -1405,6 +1423,7 @@ media.cdn.queniuqe.com
 .yikexue.com
 .zhixue.com
 .kanxue.com
+.hanyuguoxue.com
 .yunzhuxue.com
 .zhangyue.com
 .awemeugwave.com
@@ -1454,6 +1473,8 @@ media.cdn.queniuqe.com
 .ysjf.com
 .53kf.com
 .hisensekf.com
+.95ykf.com
+.kmf.com
 .cloudflareperf.com
 .sctv-tf.com
 .qqtf.com
@@ -1462,6 +1483,7 @@ media.cdn.queniuqe.com
 .lanzouf.com
 .4399swf.com
 .uzzf.com
+.zt-g.com
 .jtg2g.com
 .cctv4g.com
 .frp-bag.com
@@ -1496,6 +1518,7 @@ media.cdn.queniuqe.com
 .wosaimg.com
 .bdxiguaimg.com
 .cmbimg.com
+.xmcimg.com
 .vcimg.com
 .bdimg.com
 .qcloudimg.com
@@ -1691,6 +1714,7 @@ media.cdn.queniuqe.com
 .idongdong.com
 .qudong.com
 .xinchong.com
+.muchong.com
 .tuchong.com
 .ituchong.com
 .kaihong.com
@@ -1750,6 +1774,7 @@ media.cdn.queniuqe.com
 .fugetech.com
 .calorietech.com
 .activity-zhendingtech.com
+.xiaopaitech.com
 .trunktech.com
 .narwaltech.com
 .tcltech.com
@@ -1757,6 +1782,7 @@ media.cdn.queniuqe.com
 .dothantech.com
 .duxiaomantech.com
 .dxmlcfintech.com
+.umfintech.com
 .duxiaomanfintech.com
 .gdliontech.com
 .allawntech.com
@@ -1777,6 +1803,8 @@ media.cdn.queniuqe.com
 .hongyuanqh.com
 .dxmyqh.com
 .uonline-sh.com
+.haiercash.com
+.youcash.com
 .goofish.com
 .rockyenglish.com
 .centuryenglish.com
@@ -1912,6 +1940,7 @@ media.cdn.queniuqe.com
 .shanxijianzhuzizhi.com
 .cnanzhi.com
 .shangyexinzhi.com
+.okii.com
 .wumii.com
 .megvii.com
 .b612kaji.com
@@ -2046,6 +2075,7 @@ media.cdn.queniuqe.com
 .duoyi.com
 .ygduoyi.com
 .guazi.com
+.lezi.com
 .itjuzi.com
 .z28j.com
 .zbj.com
@@ -2078,6 +2108,7 @@ media.cdn.queniuqe.com
 .bx1k.com
 .17k.com
 .7k7k.com
+.eebbk.com
 .zgbk.com
 .guojibk.com
 .rdfybk.com
@@ -2136,6 +2167,7 @@ media.cdn.queniuqe.com
 .leautolink.com
 .pkoplink.com
 .qjmotorlink.com
+.jslink.com
 .comfylink.com
 .iflyink.com
 .threatbook.com
@@ -2246,6 +2278,8 @@ i.dell.com
 .yaoyl.com
 .ebscn-am.com
 .71.am.com
+.robam.com
+.shoprobam.com
 .jlc-cam.com
 .jlccam.com
 .kajicam.com
@@ -2298,6 +2332,7 @@ i.dell.com
 .jlc-drm.com
 .choiceform.com
 .fqopenplatform.com
+.sekorm.com
 .xxrsm.com
 .shebiaotm.com
 .chnppmuseum.com
@@ -2367,6 +2402,7 @@ i.dell.com
 .qianqian.com
 .souqian.com
 .fenbilantian.com
+.53zaixian.com
 .quyixian.com
 .fanxian.com
 .dxmbaoxian.com
@@ -2414,6 +2450,7 @@ i.dell.com
 .china-nengyuan.com
 .bangongziyuan.com
 .17van.com
+.wan.com
 .wo1wan.com
 .xdwan.com
 .gangwan.com
@@ -2423,6 +2460,7 @@ i.dell.com
 .tanwan.com
 .zuhaowan.com
 .duowan.com
+.littleswan.com
 .juwan.com
 .tuwan.com
 .changyan.com
@@ -2526,6 +2564,7 @@ www.layuicdn.com
 .ljcdn.com
 .zjcdn.com
 .dbankcdn.com
+.360dlcdn.com
 .dmallcdn.com
 .ctlcdn.com
 .qtlcdn.com
@@ -3215,6 +3254,7 @@ ocsp.globalsign.com
 .ntalker.com
 .techwalker.com
 .hbooker.com
+.everisker.com
 .zealer.com
 .sgamer.com
 .camscanner.com
@@ -3269,6 +3309,7 @@ ocsp.globalsign.com
 .guokr.com
 .ifanr.com
 .dxmjinr.com
+.cloudpnr.com
 .kugousenior.com
 .honor.com
 .hihonor.com
@@ -3280,6 +3321,7 @@ ocsp.globalsign.com
 .ucloudstor.com
 .qingstor.com
 .bhsr.com
+.gzmtr.com
 .aiketour.com
 .sparkletour.com
 .springtour.com
@@ -3331,6 +3373,7 @@ cdnstatic.tencentcs.com
 .120askimages.com
 .snowballsecurities.com
 .sinopecsales.com
+.yokagames.com
 .cgames.com
 .epicgames.com
 .starworldgames.com
@@ -3384,6 +3427,7 @@ cdnstatic.tencentcs.com
 .bthhotels.com
 .dutils.com
 .zymls.com
+.deli-tools.com
 .nia-teams.com
 .dedecms.com
 .ztems.com
@@ -3456,6 +3500,8 @@ cdnstatic.tencentcs.com
 .yihedoors.com
 .mddclass.com
 .zzclass.com
+.gdpass.com
+.lingnanpass.com
 .koopass.com
 .cleargrass.com
 .bootcss.com
@@ -3553,6 +3599,8 @@ cdnstatic.tencentcs.com
 .chinaaet.com
 .instreet.com
 .igetget.com
+.yoyoticket.com
+.gzmtrticket.com
 .papocket.com
 .poweremarket.com
 .coolapkmarket.com
@@ -3621,6 +3669,7 @@ dl.ubnt.com
 .ziroomapartment.com
 .steamcontent.com
 .alibabausercontent.com
+.meiqiausercontent.com
 .giteeusercontent.com
 .steamusercontent.com
 .ifanrusercontent.com
@@ -3632,6 +3681,7 @@ dl.ubnt.com
 .sobot.com
 .coffee-iot.com
 .jingheiot.com
+.skyworthiot.com
 .hikiot.com
 .kiwiot.com
 .eziot.com
@@ -3698,10 +3748,12 @@ dl.ubnt.com
 .fengedu.com
 .zjxhedu.com
 .cnsciedu.com
+.baoxuexiedu.com
 .ledu.com
 .moedu.com
 .dearedu.com
 .chinalawedu.com
+.lxzwedu.com
 .oldboyedu.com
 .ecloud-gdu.com
 .baidu.com
@@ -3711,6 +3763,8 @@ dl.ubnt.com
 .dcshfu.com
 .weicaifu.com
 .nicaifu.com
+.qifu.com
+.huifu.com
 .shoujihuifu.com
 .wnhuifu.com
 .appjiagu.com
@@ -3904,6 +3958,7 @@ dl.ubnt.com
 .colorv.com
 .edgesrv.com
 .ksapisrv.com
+.coocaatv.com
 .cctv.com
 .sctv.com
 .letv.com
@@ -3962,6 +4017,7 @@ dl.ubnt.com
 .gifshow.com
 .frp-now.com
 .xiaoeknow.com
+.xeknow.com
 .uiwow.com
 .chinaqw.com
 .lanzouw.com
@@ -3979,6 +4035,7 @@ dl.ubnt.com
 .hemamax.com
 .emumax.com
 .fengcx.com
+.cmgadx.com
 .uneedx.com
 .zhidx.com
 .yundaex.com
@@ -4004,6 +4061,7 @@ dl.ubnt.com
 .fcbox.com
 .chainedbox.com
 .cabbagebox.com
+.skyworthbox.com
 .miaibox.com
 .duokanbox.com
 .emarbox.com
@@ -4050,7 +4108,9 @@ dl.ubnt.com
 .mipay.com
 .lehuipay.com
 .ulpay.com
+.umpay.com
 .dxmpay.com
+.chanpay.com
 .lianlianpay.com
 .123panpay.com
 .tenpay.com
@@ -4066,6 +4126,7 @@ dl.ubnt.com
 .ruubypay.com
 .oray.com
 .frp-say.com
+.bjsubway.com
 .lxway.com
 .starbaby.com
 .cy.com
@@ -4123,6 +4184,7 @@ dl.ubnt.com
 .infini-fantasy.com
 .cnbksy.com
 .shumensy.com
+.chinahpsy.com
 .wztsy.com
 .tiancity.com
 .saicmobility.com
@@ -4148,6 +4210,7 @@ gstore.val.manlaxy.com
 .imsyy.com
 .4399yyy.com
 .cdnjtzy.com
+.stzy.com
 .52z.com
 .chinaz.com
 .jamcz.com
@@ -4402,6 +4465,7 @@ gstore.val.manlaxy.com
 .netstatic.net
 .zstatic.net
 .mslmc.net
+.szmc.net
 .jjwxc.net
 .116cd.net
 .chinapubmed.net
@@ -4514,6 +4578,7 @@ time.izatcloud.net
 .chaojituzi.net
 .ytokj.net
 .gmoj.net
+.eebbk.net
 .ucloudstack.net
 .uslk.net
 .webok.net
@@ -4743,6 +4808,7 @@ time.izatcloud.net
 .tcwqqdy.guru
 .epicgames.dev
 .b23.tv
+.vidda.tv
 .xiaoka.tv
 .liblib.tv
 .aisee.tv

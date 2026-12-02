@@ -54,6 +54,7 @@ DOMAIN-SUFFIX,jasper.ai
 DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-SUFFIX,plannotator.ai
 DOMAIN-SUFFIX,cerebras.ai
+DOMAIN-SUFFIX,vibes.ai
 DOMAIN-SUFFIX,chutes.ai
 DOMAIN-SUFFIX,artificialanalysis.ai
 DOMAIN-SUFFIX,jetbrains.ai
@@ -74,9 +75,12 @@ DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,context7.com
 DOMAIN-SUFFIX,grokipedia.com
 DOMAIN-SUFFIX,dola.com
+DOMAIN-SUFFIX,llama.com
 DOMAIN-SUFFIX,ollama.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,codeiumdata.com
+DOMAIN-SUFFIX,ai.meta.com
+DOMAIN-SUFFIX,aidemos.meta.com
 DOMAIN,api.github.com
 DOMAIN-SUFFIX,magnific.com
 DOMAIN-SUFFIX,anthropic.com
