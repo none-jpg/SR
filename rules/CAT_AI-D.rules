@@ -92,6 +92,7 @@ DOMAIN-SUFFIX,youmind.com
 DOMAIN-SUFFIX,marscode.com
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,chatbotclaude.com
+DOMAIN-SUFFIX,openaimerge.com
 DOMAIN,geminiweb-pa.clients6.google.com
 DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
@@ -192,6 +193,7 @@ DOMAIN-SUFFIX,elevenlabsusercontent.com
 DOMAIN-SUFFIX,grokbot.com
 DOMAIN-SUFFIX,copilot.com
 DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,identrust.com
 DOMAIN,copilot-workspace.githubnext.com
