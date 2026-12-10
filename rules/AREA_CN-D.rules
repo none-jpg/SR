@@ -183,7 +183,6 @@ DOMAIN-SUFFIX,xn--io0a7i
 DOMAIN-SUFFIX,tidb.ai
 DOMAIN-SUFFIX,dui.ai
 DOMAIN-SUFFIX,shengyi.ai
-DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,qwen.ai
 DOMAIN-SUFFIX,daogou.ai
 DOMAIN-SUFFIX,z.ai
@@ -2304,6 +2303,7 @@ DOMAIN-SUFFIX,moulem.com
 DOMAIN-SUFFIX,agrantsem.com
 DOMAIN-SUFFIX,jlc-dfm.com
 DOMAIN-SUFFIX,jlcdfm.com
+DOMAIN-SUFFIX,qingtingfm.com
 DOMAIN-SUFFIX,lizhifm.com
 DOMAIN-SUFFIX,novelfm.com
 DOMAIN-SUFFIX,xiaoyuzhoufm.com

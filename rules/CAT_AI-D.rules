@@ -46,6 +46,8 @@ DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,kimi.ai
 DOMAIN-SUFFIX,duck.ai
 DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,qwenlm.ai
+DOMAIN-SUFFIX,qwen.ai
 DOMAIN-SUFFIX,devin.ai
 DOMAIN-SUFFIX,h2o.ai
 DOMAIN-SUFFIX,lmstudio.ai

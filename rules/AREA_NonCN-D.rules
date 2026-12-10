@@ -2709,6 +2709,7 @@ DOMAIN-SUFFIX,tsi.ai
 DOMAIN-SUFFIX,duck.ai
 DOMAIN-SUFFIX,mistral.ai
 DOMAIN-SUFFIX,intel.ai
+DOMAIN-SUFFIX,qwenlm.ai
 DOMAIN-SUFFIX,visa.com.ai
 DOMAIN-SUFFIX,google.com.ai
 DOMAIN-SUFFIX,dell.com.ai
@@ -2718,6 +2719,7 @@ DOMAIN-SUFFIX,shedevrum.ai
 DOMAIN-SUFFIX,dailym.ai
 DOMAIN-SUFFIX,jan.ai
 DOMAIN-SUFFIX,pornpen.ai
+DOMAIN-SUFFIX,qwen.ai
 DOMAIN-SUFFIX,gmgn.ai
 DOMAIN-SUFFIX,tenbin.ai
 DOMAIN-SUFFIX,devin.ai
@@ -19638,11 +19640,6 @@ DOMAIN-SUFFIX,airuniversity.af.edu
 DOMAIN-SUFFIX,sharif.edu
 DOMAIN,wrds-www.wharton.upenn.edu
 DOMAIN-SUFFIX,princeton.edu
-DOMAIN,utcnist2.colorado.edu
-DOMAIN,utcnist3.colorado.edu
-DOMAIN,ntp-c.colorado.edu
-DOMAIN,ut1-time.colorado.edu
-DOMAIN,utcnist.colorado.edu
 DOMAIN-SUFFIX,uchicago.edu
 DOMAIN-SUFFIX,brookings.edu
 DOMAIN-SUFFIX,isc.sans.edu
