@@ -20,6 +20,7 @@ DOMAIN-SUFFIX,claude.site
 DOMAIN-SUFFIX,chatgpt.site
 DOMAIN-SUFFIX,diabrowser.engineering
 DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN,antigravity.static.usercontent.goog
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,comfyci.org
 DOMAIN-SUFFIX,deepwiki.org
@@ -100,6 +101,7 @@ DOMAIN,alkalicore-pa.clients6.google.com
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 DOMAIN,appsgenaiserver-pa.clients6.google.com
+DOMAIN,aicode.clients6.google.com
 DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN-SUFFIX,gemini.google.com
@@ -111,8 +113,13 @@ DOMAIN-SUFFIX,labs.google.com
 DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,apis.google.com
 DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,alkalicore-pa.clients.google.com
+DOMAIN,alkalimakersuite-pa.clients.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,appsgenaiserver-pa.clients.google.com
+DOMAIN,aicode.clients.google.com
 DOMAIN-SUFFIX,flow.google.com
+DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,stripe.com
@@ -145,6 +152,7 @@ DOMAIN-SUFFIX,ciciaicdn.com
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,manuscdn.com
 DOMAIN-SUFFIX,dreamgen.com
+DOMAIN-SUFFIX,qwen.com
 DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,claudestudio.com
 DOMAIN-SUFFIX,envato.com

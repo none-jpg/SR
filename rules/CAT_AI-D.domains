@@ -20,6 +20,7 @@
 .chatgpt.site
 .diabrowser.engineering
 .antigravity-unleash.goog
+antigravity.static.usercontent.goog
 .openai.org
 .comfyci.org
 .deepwiki.org
@@ -100,6 +101,7 @@ alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients6.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 appsgenaiserver-pa.clients6.google.com
+aicode.clients6.google.com
 .bard.google.com
 .makersuite.google.com
 .gemini.google.com
@@ -111,8 +113,13 @@ appsgenaiserver-pa.clients6.google.com
 .jules.google.com
 .apis.google.com
 geminiweb-pa.clients.google.com
+alkalicore-pa.clients.google.com
+alkalimakersuite-pa.clients.google.com
+webchannel-alkalimakersuite-pa.clients.google.com
 appsgenaiserver-pa.clients.google.com
+aicode.clients.google.com
 .flow.google.com
+.antigravity.google.com
 .stitch.withgoogle.com
 .poe.com
 .stripe.com
@@ -145,6 +152,7 @@ cdn.usefathom.com
 .intercomcdn.com
 .manuscdn.com
 .dreamgen.com
+.qwen.com
 .langchain.com
 .claudestudio.com
 .envato.com
