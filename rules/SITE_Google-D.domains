@@ -197,6 +197,7 @@
 .youtube.co.th
 .google.co.th
 .gemma.ai
+.g.ai
 .api.ai
 .google.com.ai
 .google.bi
@@ -553,6 +554,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 .adwords-community.com
 .advertisercommunity.com
 .advertiserscommunity.com
+.youtube-3rd-party.com
 .publishproxy.com
 .oauthz.com
 .google.sm
@@ -633,6 +635,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 .google.so
 .google.to
 .youtube.jp
+.doubleclick.ne.jp
 .youtube.co.jp
 .google.co.jp
 .blogspot.jp

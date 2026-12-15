@@ -197,6 +197,7 @@ DOMAIN-SUFFIX,google.sh
 DOMAIN-SUFFIX,youtube.co.th
 DOMAIN-SUFFIX,google.co.th
 DOMAIN-SUFFIX,gemma.ai
+DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,api.ai
 DOMAIN-SUFFIX,google.com.ai
 DOMAIN-SUFFIX,google.bi
@@ -553,6 +554,7 @@ DOMAIN-SUFFIX,charlestonroadregistry.com
 DOMAIN-SUFFIX,adwords-community.com
 DOMAIN-SUFFIX,advertisercommunity.com
 DOMAIN-SUFFIX,advertiserscommunity.com
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,publishproxy.com
 DOMAIN-SUFFIX,oauthz.com
 DOMAIN-SUFFIX,google.sm
@@ -633,6 +635,7 @@ DOMAIN-SUFFIX,blogspot.ro
 DOMAIN-SUFFIX,google.so
 DOMAIN-SUFFIX,google.to
 DOMAIN-SUFFIX,youtube.jp
+DOMAIN-SUFFIX,doubleclick.ne.jp
 DOMAIN-SUFFIX,youtube.co.jp
 DOMAIN-SUFFIX,google.co.jp
 DOMAIN-SUFFIX,blogspot.jp
