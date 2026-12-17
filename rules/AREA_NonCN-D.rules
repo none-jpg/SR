@@ -1887,6 +1887,7 @@ DOMAIN-SUFFIX,mozillafoundation.org
 DOMAIN-SUFFIX,ieeefoundation.org
 DOMAIN-SUFFIX,nikefoundation.org
 DOMAIN-SUFFIX,oraclefoundation.org
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,rolfoundation.org
 DOMAIN-SUFFIX,sylfoundation.org
 DOMAIN-SUFFIX,osmfoundation.org
@@ -2750,6 +2751,7 @@ DOMAIN-SUFFIX,artificialanalysis.ai
 DOMAIN-SUFFIX,jetbrains.ai
 DOMAIN-SUFFIX,karechat.ai
 DOMAIN-SUFFIX,coderabbit.ai
+DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,zeibit.ai
 DOMAIN-SUFFIX,ukit.ai
 DOMAIN-SUFFIX,forefront.ai

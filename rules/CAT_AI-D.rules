@@ -24,6 +24,7 @@ DOMAIN,antigravity.static.usercontent.goog
 DOMAIN-SUFFIX,openai.org
 DOMAIN-SUFFIX,comfyci.org
 DOMAIN-SUFFIX,deepwiki.org
+DOMAIN-SUFFIX,openaifoundation.org
 DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,comfy.org
 DOMAIN-SUFFIX,comfyregistry.org
@@ -63,6 +64,7 @@ DOMAIN-SUFFIX,chutes.ai
 DOMAIN-SUFFIX,artificialanalysis.ai
 DOMAIN-SUFFIX,jetbrains.ai
 DOMAIN-SUFFIX,coderabbit.ai
+DOMAIN-SUFFIX,tabbit.ai
 DOMAIN-SUFFIX,moonshot.ai
 DOMAIN-SUFFIX,openart.ai
 DOMAIN-SUFFIX,lovart.ai
