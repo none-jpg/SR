@@ -17,7 +17,6 @@ DOMAIN-SUFFIX,breakdown.me
 DOMAIN-SUFFIX,skype
 DOMAIN-SUFFIX,azure
 DOMAIN-SUFFIX,microsoft.se
-DOMAIN-SUFFIX,onedrive
 DOMAIN-SUFFIX,bing
 DOMAIN-SUFFIX,github.blog
 DOMAIN-SUFFIX,xbox360.org
@@ -570,7 +569,6 @@ DOMAIN-SUFFIX,microsoft.ro
 DOMAIN-SUFFIX,microsoft.jp
 DOMAIN-SUFFIX,vscodeedu.app
 DOMAIN-SUFFIX,github.career
-DOMAIN-SUFFIX,onedriveupdater
 DOMAIN-SUFFIX,microsoft.es
 DOMAIN-SUFFIX,beth.games
 DOMAIN-SUFFIX,microsoft.is
