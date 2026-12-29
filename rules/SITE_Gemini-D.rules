@@ -23,6 +23,7 @@ DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
 DOMAIN,aicode.clients6.google.com
 DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,notebook.google.com
 DOMAIN-SUFFIX,opal.google.com
@@ -54,6 +55,7 @@ DOMAIN,antigravity-pa.googleapis.com
 DOMAIN,labstailwind.pa.googleapis.com
 DOMAIN,aicode.googleapis.com
 DOMAIN,generativelanguage.googleapis.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,notebooklm.googleapis.com
 DOMAIN,cloudaicompanion.googleapis.com
 DOMAIN,antigravity.googleapis.com

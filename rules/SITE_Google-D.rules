@@ -33,6 +33,7 @@ DOMAIN-SUFFIX,youtube.com.lb
 DOMAIN-SUFFIX,google.com.lb
 DOMAIN-SUFFIX,google.com.sb
 DOMAIN-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c
+DOMAIN-SUFFIX,youtube.ec
 DOMAIN-SUFFIX,youtube.com.ec
 DOMAIN-SUFFIX,google.com.ec
 DOMAIN-SUFFIX,xn--qcka1pmc
@@ -42,6 +43,7 @@ DOMAIN-SUFFIX,google.ad
 DOMAIN-SUFFIX,youtube.com.bd
 DOMAIN-SUFFIX,google.com.bd
 DOMAIN-SUFFIX,google.cd
+DOMAIN-SUFFIX,youtube.id
 DOMAIN-SUFFIX,womenwill.id
 DOMAIN-SUFFIX,youtube.co.id
 DOMAIN-SUFFIX,google.co.id
@@ -92,6 +94,7 @@ DOMAIN-SUFFIX,gle
 DOMAIN-SUFFIX,google
 DOMAIN-SUFFIX,youtube.me
 DOMAIN-SUFFIX,google.me
+DOMAIN-SUFFIX,youtube.co.me
 DOMAIN-SUFFIX,chrome
 DOMAIN-SUFFIX,google.ne
 DOMAIN-SUFFIX,youtube.pe
@@ -189,6 +192,7 @@ DOMAIN-SUFFIX,google.ch
 DOMAIN-SUFFIX,blogspot.ch
 DOMAIN-SUFFIX,youtube.com.gh
 DOMAIN-SUFFIX,google.com.gh
+DOMAIN-SUFFIX,youtube.com.kh
 DOMAIN-SUFFIX,google.com.kh
 DOMAIN-SUFFIX,youtube.ph
 DOMAIN-SUFFIX,youtube.com.ph
@@ -209,11 +213,13 @@ DOMAIN-SUFFIX,google.fi
 DOMAIN-SUFFIX,blogspot.fi
 DOMAIN-SUFFIX,google.com.gi
 DOMAIN-SUFFIX,google.ki
+DOMAIN-SUFFIX,youtube.li
 DOMAIN-SUFFIX,google.li
 DOMAIN-SUFFIX,blogspot.li
 DOMAIN-SUFFIX,youtube.ni
 DOMAIN-SUFFIX,youtube.com.ni
 DOMAIN-SUFFIX,google.com.ni
+DOMAIN-SUFFIX,youtube.co.ni
 DOMAIN-SUFFIX,youtube.si
 DOMAIN-SUFFIX,google.si
 DOMAIN-SUFFIX,blogspot.si
@@ -266,6 +272,7 @@ DOMAIN-SUFFIX,gmail
 DOMAIN-SUFFIX,google.ml
 DOMAIN-SUFFIX,youtube.nl
 DOMAIN-SUFFIX,google.nl
+DOMAIN-SUFFIX,youtube.co.nl
 DOMAIN-SUFFIX,blogspot.nl
 DOMAIN-SUFFIX,youtube.pl
 DOMAIN-SUFFIX,google.pl
@@ -316,6 +323,7 @@ DOMAIN-SUFFIX,asp-cc.com
 DOMAIN-SUFFIX,www.pxcc.com
 DOMAIN-SUFFIX,chroniclesec.com
 DOMAIN-SUFFIX,episodic.com
+DOMAIN-SUFFIX,youtubemusic.com
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,snapseed.com
 DOMAIN-SUFFIX,android.com
@@ -528,6 +536,7 @@ DOMAIN-SUFFIX,blogspot.com
 DOMAIN-SUFFIX,appspot.com
 DOMAIN-SUFFIX,conscrypt.com
 DOMAIN-SUFFIX,youtubemobilesupport.com
+DOMAIN-SUFFIX,youtubebrandcast.com
 DOMAIN-SUFFIX,chromecast.com
 DOMAIN-SUFFIX,youtubefanfest.com
 DOMAIN-SUFFIX,nest.com
@@ -537,6 +546,7 @@ DOMAIN-SUFFIX,crrev.com
 DOMAIN-SUFFIX,gv.com
 DOMAIN-SUFFIX,revolv.com
 DOMAIN-SUFFIX,androidtv.com
+DOMAIN-SUFFIX,youtubetv.com
 DOMAIN-SUFFIX,autodraw.com
 DOMAIN-SUFFIX,gerritcodereview.com
 DOMAIN-SUFFIX,dialogflow.com
@@ -571,6 +581,7 @@ DOMAIN-SUFFIX,gstaticcnapps.cn
 DOMAIN-SUFFIX,gkecnapps.cn
 DOMAIN-SUFFIX,googlecnapps.cn
 DOMAIN-SUFFIX,ggpht.cn
+DOMAIN-SUFFIX,youtube.hn
 DOMAIN-SUFFIX,google.hn
 DOMAIN-SUFFIX,youtube.com.hn
 DOMAIN-SUFFIX,youtube.in
@@ -698,6 +709,7 @@ DOMAIN-SUFFIX,google.ms
 DOMAIN-SUFFIX,google.ps
 DOMAIN-SUFFIX,youtube.rs
 DOMAIN-SUFFIX,google.rs
+DOMAIN-SUFFIX,youtube.co.rs
 DOMAIN-SUFFIX,blogspot.rs
 DOMAIN-SUFFIX,nexus
 DOMAIN-SUFFIX,google.ws
@@ -749,6 +761,7 @@ DOMAIN-SUFFIX,google.ht
 DOMAIN-SUFFIX,youtube.it
 DOMAIN-SUFFIX,appbridge.it
 DOMAIN-SUFFIX,google.it
+DOMAIN-SUFFIX,youtube.co.it
 DOMAIN-SUFFIX,blogspot.it
 DOMAIN-SUFFIX,youtube.lt
 DOMAIN-SUFFIX,google.lt
@@ -843,6 +856,7 @@ DOMAIN-SUFFIX,google.by
 DOMAIN-SUFFIX,youtube.com.by
 DOMAIN-SUFFIX,blogspot.com.by
 DOMAIN-SUFFIX,near.by
+DOMAIN-SUFFIX,youtube.com.cy
 DOMAIN-SUFFIX,google.com.cy
 DOMAIN-SUFFIX,blogspot.com.cy
 DOMAIN-SUFFIX,google.gy

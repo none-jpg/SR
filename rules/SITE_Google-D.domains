@@ -33,6 +33,7 @@
 .google.com.lb
 .google.com.sb
 .xn--p8j9a0d9c9a.xn--q9jyb4c
+.youtube.ec
 .youtube.com.ec
 .google.com.ec
 .xn--qcka1pmc
@@ -42,6 +43,7 @@
 .youtube.com.bd
 .google.com.bd
 .google.cd
+.youtube.id
 .womenwill.id
 .youtube.co.id
 .google.co.id
@@ -92,6 +94,7 @@
 .google
 .youtube.me
 .google.me
+.youtube.co.me
 .chrome
 .google.ne
 .youtube.pe
@@ -189,6 +192,7 @@
 .blogspot.ch
 .youtube.com.gh
 .google.com.gh
+.youtube.com.kh
 .google.com.kh
 .youtube.ph
 .youtube.com.ph
@@ -209,11 +213,13 @@
 .blogspot.fi
 .google.com.gi
 .google.ki
+.youtube.li
 .google.li
 .blogspot.li
 .youtube.ni
 .youtube.com.ni
 .google.com.ni
+.youtube.co.ni
 .youtube.si
 .google.si
 .blogspot.si
@@ -266,6 +272,7 @@
 .google.ml
 .youtube.nl
 .google.nl
+.youtube.co.nl
 .blogspot.nl
 .youtube.pl
 .google.pl
@@ -316,6 +323,7 @@
 .www.pxcc.com
 .chroniclesec.com
 .episodic.com
+.youtubemusic.com
 .gstatic.com
 .snapseed.com
 .android.com
@@ -528,6 +536,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 .appspot.com
 .conscrypt.com
 .youtubemobilesupport.com
+.youtubebrandcast.com
 .chromecast.com
 .youtubefanfest.com
 .nest.com
@@ -537,6 +546,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 .gv.com
 .revolv.com
 .androidtv.com
+.youtubetv.com
 .autodraw.com
 .gerritcodereview.com
 .dialogflow.com
@@ -571,6 +581,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 .gkecnapps.cn
 .googlecnapps.cn
 .ggpht.cn
+.youtube.hn
 .google.hn
 .youtube.com.hn
 .youtube.in
@@ -698,6 +709,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 .google.ps
 .youtube.rs
 .google.rs
+.youtube.co.rs
 .blogspot.rs
 .nexus
 .google.ws
@@ -749,6 +761,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 .youtube.it
 .appbridge.it
 .google.it
+.youtube.co.it
 .blogspot.it
 .youtube.lt
 .google.lt
@@ -843,6 +856,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 .youtube.com.by
 .blogspot.com.by
 .near.by
+.youtube.com.cy
 .google.com.cy
 .blogspot.com.cy
 .google.gy
