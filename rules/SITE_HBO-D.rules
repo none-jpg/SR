@@ -75,6 +75,7 @@ DOMAIN-SUFFIX,manifest.prod.boltdns.net
 DOMAIN-SUFFIX,hbolacontent.net
 DOMAIN-SUFFIX,hbo.com.c.footprint.net
 DOMAIN-SUFFIX,hbogeo.cust.footprint.net
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN-SUFFIX,dai3fd1oh325y.cloudfront.net
 DOMAIN-SUFFIX,hbo.map.fastly.net
 DOMAIN-SUFFIX,hbo.eu

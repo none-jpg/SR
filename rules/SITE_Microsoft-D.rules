@@ -556,6 +556,7 @@ DOMAIN-SUFFIX,graphengine.io
 DOMAIN-SUFFIX,gh.io
 DOMAIN-SUFFIX,atom.io
 DOMAIN-SUFFIX,microsoft-falcon.io
+DOMAIN-SUFFIX,azurecr.io
 DOMAIN-SUFFIX,ghcr.io
 DOMAIN-SUFFIX,azurecontainer.io
 DOMAIN-SUFFIX,adaptivecards.io
@@ -657,6 +658,7 @@ DOMAIN-SUFFIX,a122.dscg3.akamai.net
 DOMAIN-SUFFIX,a767.dscg3.akamai.net
 DOMAIN-SUFFIX,a1158.g.akamai.net
 DOMAIN-SUFFIX,acompli.net
+DOMAIN-SUFFIX,int-azure-api.net
 DOMAIN-SUFFIX,azure-api.net
 DOMAIN-SUFFIX,hotmail.net
 DOMAIN-SUFFIX,azure-apim.net

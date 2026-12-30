@@ -556,6 +556,7 @@ github-production-user-asset-6210df.s3.amazonaws.com
 .gh.io
 .atom.io
 .microsoft-falcon.io
+.azurecr.io
 .ghcr.io
 .azurecontainer.io
 .adaptivecards.io
@@ -657,6 +658,7 @@ github-production-user-asset-6210df.s3.amazonaws.com
 .a767.dscg3.akamai.net
 .a1158.g.akamai.net
 .acompli.net
+.int-azure-api.net
 .azure-api.net
 .hotmail.net
 .azure-apim.net
