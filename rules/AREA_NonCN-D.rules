@@ -2305,6 +2305,7 @@ DOMAIN-SUFFIX,chat.lmsys.org
 DOMAIN-SUFFIX,md-t.org
 DOMAIN-SUFFIX,pornscat.org
 DOMAIN-SUFFIX,dirtyscat.org
+DOMAIN-SUFFIX,scriptcat.org
 DOMAIN-SUFFIX,isgreat.org
 DOMAIN-SUFFIX,redhat.org
 DOMAIN-SUFFIX,scala-sbt.org
@@ -2782,6 +2783,7 @@ DOMAIN-SUFFIX,pplx.ai
 DOMAIN-SUFFIX,simianx.ai
 DOMAIN-SUFFIX,syntx.ai
 DOMAIN-SUFFIX,zenmux.ai
+DOMAIN-SUFFIX,workbuddy.ai
 DOMAIN-SUFFIX,dify.ai
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,bitz.ai
@@ -4641,6 +4643,7 @@ DOMAIN-SUFFIX,dropboxstatic.com
 DOMAIN-SUFFIX,ebaystatic.com
 DOMAIN-SUFFIX,bbystatic.com
 DOMAIN-SUFFIX,oreillystatic.com
+DOMAIN-SUFFIX,blzstatic.com
 DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,paypal-galactic.com
 DOMAIN-SUFFIX,ciscokinetic.com
@@ -5983,6 +5986,7 @@ DOMAIN-SUFFIX,ggoogle.com
 DOMAIN-SUFFIX,withgoogle.com
 DOMAIN-SUFFIX,thinkwithgoogle.com
 DOMAIN-SUFFIX,igoogle.com
+DOMAIN-SUFFIX,adsbygoogle.com
 DOMAIN-SUFFIX,gooogle.com
 DOMAIN-SUFFIX,froogle.com
 DOMAIN-SUFFIX,avgle.com
@@ -15151,6 +15155,7 @@ DOMAIN-SUFFIX,aadmv.com
 DOMAIN-SUFFIX,nbcumv.com
 DOMAIN-SUFFIX,82mvmv.com
 DOMAIN-SUFFIX,59mvmv.com
+DOMAIN-SUFFIX,nudeov.com
 DOMAIN-SUFFIX,bgov.com
 DOMAIN-SUFFIX,adobegov.com
 DOMAIN-SUFFIX,tarkov.com
@@ -19831,6 +19836,7 @@ DOMAIN-SUFFIX,stripe.dev
 DOMAIN-SUFFIX,cloudflare.dev
 DOMAIN-SUFFIX,firebase.dev
 DOMAIN-SUFFIX,librewolf.dev
+DOMAIN-SUFFIX,protobuf.dev
 DOMAIN-SUFFIX,g.dev
 DOMAIN-SUFFIX,tg.dev
 DOMAIN-SUFFIX,t-tech.dev
