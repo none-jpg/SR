@@ -13,6 +13,7 @@
 .doh.pub
 .gtm.pub
 .igtm.pub
+.wenjuan.pub
 dns.pub
 .volc-dns.pub
 .dns.pub
@@ -130,6 +131,7 @@ api.blipsandchitz.me
 .nihaoafrica.org
 .yiqifa.org
 .hujia.org
+.sae-china.org
 .ruby-china.org
 .mechina.org
 .rubyconfchina.org
@@ -191,6 +193,7 @@ kms.03k.org
 .shssp.org
 .cn.pool.ntp.org
 .nowcoder.org
+.openeuler.org
 .hapjs.org
 .58dns.org
 .wscdns.org
@@ -211,6 +214,7 @@ kms.03k.org
 .discuz.org
 .mijia.tech
 .iotronic.tech
+.catarc.tech
 .dreame.tech
 .13th.tech
 .xmoj.tech
@@ -307,6 +311,7 @@ end-api.shallow.ink
 .laoban100.com
 .hongbo100.com
 .ets100.com
+.gaotu100.com
 .zggx100.com
 .500.com
 .value500.com
@@ -502,6 +507,7 @@ izattime.qcomgeo2.com
 .163.com
 .webgame163.com
 .qq163.com
+.net263.com
 .17173.com
 .cr173.com
 .dd373.com
@@ -584,6 +590,7 @@ izattime.qcomgeo2.com
 .35.com
 .123245.com
 .2345.com
+.yangcong345.com
 .55.com
 .10155.com
 .8008205555.com
@@ -591,6 +598,7 @@ izattime.qcomgeo2.com
 .sc96655.com
 .2265.com
 .dida365.com
+.xfb365.com
 .zpb365.com
 .ucloud365.com
 .zyh365.com
@@ -897,6 +905,7 @@ cn.download.nvidia.com
 .yoojia.com
 .wandoujia.com
 .lingshoujia.com
+.leyoujia.com
 .jiyoujia.com
 .tujia.com
 .maxjia.com
@@ -916,6 +925,7 @@ cn.download.nvidia.com
 .juxia.com
 .jisuxia.com
 .gtja.com
+.konka.com
 .shangri-la.com
 .tianlala.com
 .openvela.com
@@ -993,6 +1003,7 @@ cn.download.nvidia.com
 .talkingdata.com
 .jindidata.com
 .gaojidata.com
+.cbndata.com
 .nmrdata.com
 .gugudata.com
 .meitudata.com
@@ -1010,6 +1021,7 @@ cn.download.nvidia.com
 .cloudhuaihua.com
 .jianbihua.com
 .gmanhua.com
+.zaimanhua.com
 .kuaikanmanhua.com
 .baozoumanhua.com
 .youhua.com
@@ -1020,6 +1032,7 @@ cn.download.nvidia.com
 .py-axa.com
 .zhiexa.com
 .ximalaya.com
+.mengya.com
 .cloudsanya.com
 .suanya.com
 .quyaoya.com
@@ -1168,6 +1181,7 @@ cn.download.nvidia.com
 .qcc.com
 .bytetcc.com
 .sptcc.com
+.nucc.com
 .weimobdc.com
 .cecdc.com
 .imgcdc.com
@@ -1245,6 +1259,7 @@ cn.download.nvidia.com
 .qqmusic.com
 .allsaintsmusic.com
 .tencentmusic.com
+.apusic.com
 .byted-static.com
 .yhgfb-cn-static.com
 .lietou-static.com
@@ -1563,6 +1578,7 @@ cn.download.nvidia.com
 .115cloud.com
 .alibabacloud.com
 .kaijiacloud.com
+.wojiacloud.com
 .meiqiacloud.com
 .tidbcloud.com
 .obriccloud.com
@@ -1633,6 +1649,7 @@ cn.download.nvidia.com
 .xycloud.com
 .xd.com
 .58uxd.com
+.go2yd.com
 .byd.com
 .szbdyd.com
 .hiyd.com
@@ -1698,6 +1715,7 @@ cn.download.nvidia.com
 .gitee.com
 .360safe.com
 .sinesafe.com
+.ichemsafe.com
 .chinapost-life.com
 .taikanglife.com
 .linglonglife.com
@@ -1729,6 +1747,7 @@ cn.download.nvidia.com
 .aicoinstorge.com
 .zhuge.com
 .biquge.com
+.360che.com
 .315che.com
 .56che.com
 .58che.com
@@ -1918,8 +1937,10 @@ cn.download.nvidia.com
 .hackhome.com
 .niohome.com
 .autohome.com
+.meethome.com
 .ithome.com
 .189smarthome.com
+.szhome.com
 .hybiome.com
 .flyme.com
 .duifene.com
@@ -1955,6 +1976,7 @@ cn.download.nvidia.com
 .ai-kaleidoscope.com
 .foundertype.com
 media.cdn.queniuqe.com
+.xunfeihealthcare.com
 .tkhealthcare.com
 .aliyun-iot-share.com
 .volcanoaisearchshare.com
@@ -2014,10 +2036,13 @@ media.cdn.queniuqe.com
 .larksuite.com
 .sealsuite.com
 .isealsuite.com
+.yonsuite.com
+.tencentsuite.com
 .haote.com
 .leanote.com
 .shimonote.com
 .rnote.com
+.iflynote.com
 .duote.com
 .casarte.com
 .ve-trafficroute.com
@@ -2036,6 +2061,7 @@ media.cdn.queniuqe.com
 .golue.com
 .lanzoue.com
 .yuque.com
+.aidaxue.com
 .lifexue.com
 .yikexue.com
 .ydshengxue.com
@@ -2061,6 +2087,7 @@ media.cdn.queniuqe.com
 .jdcloud-elive.com
 .bcelive.com
 .tianlailive.com
+.wxworklive.com
 .quklive.com
 .huoshanlive.com
 .ihuoshanlive.com
@@ -2188,6 +2215,7 @@ media.cdn.queniuqe.com
 .zijieimg.com
 .motieimg.com
 .lawtimeimg.com
+.szhomeimg.com
 .larksuiteimg.com
 .byteimg.com
 .hdfimg.com
@@ -2228,6 +2256,7 @@ media.cdn.queniuqe.com
 .idqqimg.com
 .udqqimg.com
 .dcarimg.com
+.xcarimg.com
 .360simg.com
 .xesimg.com
 .ppsimg.com
@@ -2327,6 +2356,7 @@ media.cdn.queniuqe.com
 .yingjiesheng.com
 .zhisheng.com
 .chunyuyisheng.com
+.xfyousheng.com
 .nvsheng.com
 .jiameng.com
 .tianxiajiameng.com
@@ -2348,14 +2378,17 @@ media.cdn.queniuqe.com
 .falconsending.com
 .cloudflarestaging.com
 .1nongjing.com
+.yemacaijing.com
 .tfcaijing.com
 .ahcaijing.com
 .weilaicaijing.com
 .cloud-beijing.com
+.ezijing.com
 .cloudnanjing.com
 .shenjing.com
 .xzking.com
 .digitaling.com
+.meiling.com
 .tsparkling.com
 .51selling.com
 .goselling.com
@@ -2390,6 +2423,7 @@ media.cdn.queniuqe.com
 .1ting.com
 .97ting.com
 .wrating.com
+.tencentmeeting.com
 .guzhangting.com
 .dongting.com
 .leiting.com
@@ -2427,11 +2461,13 @@ media.cdn.queniuqe.com
 .cloudhaidong.com
 .xindong.com
 .zijietiaodong.com
+.hyhudong.com
 .qudong.com
 .xinchong.com
 .muchong.com
 .tuchong.com
 .ituchong.com
+.changhong.com
 .kaihong.com
 .kaipanhong.com
 .taobizhong.com
@@ -2454,6 +2490,7 @@ media.cdn.queniuqe.com
 .clouddatong.com
 .koudaitong.com
 .guanaitong.com
+.droitong.com
 .lvsexitong.com
 .xuexitong.com
 .xiaoxiongxitong.com
@@ -2463,6 +2500,7 @@ media.cdn.queniuqe.com
 .yuanzhiyijiantong.com
 .cloudnantong.com
 .shenzhentong.com
+.hstong.com
 .chinawutong.com
 .luyong.com
 .sursung.com
@@ -2528,6 +2566,7 @@ media.cdn.queniuqe.com
 .tencentelasticsearch.com
 .myelasticsearch.com
 .aliresearch.com
+.iflyresearch.com
 .bdispatch.com
 .pcwatch.com
 .chinabdh.com
@@ -2560,6 +2599,7 @@ media.cdn.queniuqe.com
 .jsehealth.com
 .whhhealth.com
 .ngarihealth.com
+.iflyhealth.com
 .geovisearth.com
 .skyworth.com
 .lenauth.com
@@ -2582,6 +2622,7 @@ media.cdn.queniuqe.com
 .speedifyvolcai.com
 .xincai.com
 .xiucai.com
+.qiandai.com
 .koudai.com
 .voleai.com
 .xingyeai.com
@@ -2671,6 +2712,7 @@ media.cdn.queniuqe.com
 .cnhubei.com
 .koubei.com
 .cloudhefei.com
+.xinfei.com
 .xunlei.com
 .famulei.com
 .mei.com
@@ -2743,6 +2785,7 @@ media.cdn.queniuqe.com
 .alitianji.com
 .moji.com
 .shidianguji.com
+.mingluji.com
 .360shouji.com
 .114shouji.com
 .xinwuji.com
@@ -2773,6 +2816,7 @@ media.cdn.queniuqe.com
 .nuomi.com
 .cignacmb-ipmi.com
 .qianuni.com
+.droi.com
 .jdcloud-api.com
 .volcengine-api.com
 .et-api.com
@@ -2895,11 +2939,13 @@ media.cdn.queniuqe.com
 .guazi.com
 .lezi.com
 .itjuzi.com
+.5i5j.com
 .z28j.com
 .mzgjbj.com
 .zbj.com
 .igamecj.com
 .gongxiangcj.com
+.dtcj.com
 .lbdj.com
 .jddj.com
 .zijiedj.com
@@ -2917,6 +2963,7 @@ media.cdn.queniuqe.com
 .xingjiesj.com
 .boosj.com
 .sqqmtj.com
+.gsxtj.com
 .lanzouj.com
 .fuwj.com
 .xunfeixxj.com
@@ -2961,6 +3008,7 @@ media.cdn.queniuqe.com
 .fromgeek.com
 .deepseek.com
 .ofweek.com
+.cbnweek.com
 .z-tek.com
 .xitek.com
 .iflytek.com
@@ -2991,6 +3039,7 @@ media.cdn.queniuqe.com
 .fbank.com
 .ibangbank.com
 .suningbank.com
+.aibank.com
 .ymbank.com
 .yillionbank.com
 .bocfullertonbank.com
@@ -2998,6 +3047,7 @@ media.cdn.queniuqe.com
 .newupbank.com
 .shrbank.com
 .wxsbank.com
+.suzhoubank.com
 .xwbank.com
 .csxbank.com
 .nnthink.com
@@ -3048,6 +3098,7 @@ media.cdn.queniuqe.com
 .zxxk.com
 .wuximediaglobal.com
 .jddglobal.com
+.bydglobal.com
 .didiglobal.com
 .bcfmglobal.com
 .tcfmglobal.com
@@ -3096,8 +3147,10 @@ media.cdn.queniuqe.com
 .163mail.com
 .4399mail.com
 .petalmail.com
+.qmail.com
 .qqmail.com
 .xxtmail.com
+.263xmail.com
 .onexmail.com
 .foxmail.com
 .ai-guardrail.com
@@ -3191,6 +3244,7 @@ i.dell.com
 .ucloud-edm.com
 .codm.com
 .smzdm.com
+.bestcem.com
 .volcdem.com
 .kunlungem.com
 .ibuychem.com
@@ -3271,6 +3325,7 @@ i.dell.com
 .51pptmoban.com
 .52muban.com
 .douban.com
+.21wecan.com
 .meican.com
 .kunluncan.com
 .budingscan.com
@@ -3404,6 +3459,7 @@ i.dell.com
 .xiaoluyouxuan.com
 .jiayuan.com
 .jikexueyuan.com
+.yangcongxueyuan.com
 .yundouxueyuan.com
 .china-nengyuan.com
 .bangongziyuan.com
@@ -3427,6 +3483,7 @@ i.dell.com
 .heiyan.com
 .meiyan.com
 .cloud-shiyan.com
+.idiaoyan.com
 .chinakaoyan.com
 .tumukaoyan.com
 .maoyan.com
@@ -3458,6 +3515,7 @@ i.dell.com
 .golinkcn.com
 .qpmcn.com
 .cncn.com
+.redocn.com
 .weathercn.com
 .miercn.com
 .ebscn.com
@@ -3487,6 +3545,7 @@ i.dell.com
 .ku6cdn.com
 .17cdn.com
 .88cdn.com
+.tujiacdn.com
 .feishukacdn.com
 .kaolacdn.com
 .zebracdn.com
@@ -3638,6 +3697,7 @@ www.layuicdn.com
 .cztvcdn.com
 .myhwcdn.com
 .lufaxcdn.com
+.gsxcdn.com
 .ctxcdn.com
 .100ycdn.com
 .1ycdn.com
@@ -3699,13 +3759,16 @@ ocsp.globalsign.com
 .rongechain.com
 .docin.com
 .xinyuanfin.com
+.cnfin.com
 .combofin.com
 .antfin.com
 .finzfin.com
 .filmorigin.com
 .gclouddolphin.com
 .cloudtianjin.com
+.mixiaojin.com
 .360taojin.com
+.lockin.com
 .airguilin.com
 .ubuntukylin.com
 .ucloudadmin.com
@@ -3809,7 +3872,9 @@ ocsp.globalsign.com
 .05sun.com
 .ipchaxun.com
 .hexun.com
+.yidianzixun.com
 .qianxun.com
+.xf-yun.com
 .163yun.com
 .kaifayun.com
 .hangjiayun.com
@@ -3829,6 +3894,7 @@ ocsp.globalsign.com
 .xinhuazhiyun.com
 .aliyun.com
 .anhuiyun.com
+.guanyiyun.com
 .zhiziyun.com
 .blyun.com
 .mblyun.com
@@ -3866,6 +3932,7 @@ ocsp.globalsign.com
 .duolabao.com
 .izuchebao.com
 .chashebao.com
+.fangchengbao.com
 .faxingbao.com
 .fengkongbao.com
 .bendibao.com
@@ -3884,6 +3951,7 @@ ocsp.globalsign.com
 .yxbao.com
 .imedao.com
 .icaidao.com
+.qizhidao.com
 .ijiandao.com
 .bibaodao.com
 .zuodao.com
@@ -3929,6 +3997,7 @@ ocsp.globalsign.com
 .pglstatp-toutiao.com
 .toutiao.com
 .ctoutiao.com
+.kefutoutiao.com
 .gaodunwangxiao.com
 .adhuanxiao.com
 .yunxiao.com
@@ -4042,6 +4111,7 @@ ocsp.globalsign.com
 .qikoo.com
 .sumkoo.com
 .faloo.com
+.hrloo.com
 .ddooo.com
 .okooo.com
 .iuoooo.com
@@ -4063,6 +4133,7 @@ ocsp.globalsign.com
 .hero.com
 .vipmro.com
 .fazhipro.com
+.spsspro.com
 .xxsypro.com
 .qd-metro.com
 .shmetro.com
@@ -4089,6 +4160,9 @@ ocsp.globalsign.com
 .12365auto.com
 .slbauto.com
 .flymeauto.com
+.yangwangauto.com
+.tengshiauto.com
+.bydoceanauto.com
 .amapauto.com
 .bitauto.com
 .zto.com
@@ -4249,6 +4323,7 @@ ocsp.globalsign.com
 .lanhuapp.com
 .feishuapp.com
 .tutuapp.com
+.rtxapp.com
 .myapp.com
 .adacpp.com
 .ndcpp.com
@@ -4378,6 +4453,7 @@ ocsp.globalsign.com
 .bestcrossborder.com
 .qclouder.com
 .mdeer.com
+.cargeer.com
 .linkheer.com
 .ruseer.com
 .100offer.com
@@ -4441,6 +4517,7 @@ ocsp.globalsign.com
 .pgyer.com
 .qyer.com
 .zjjslawyer.com
+.xfinfr.com
 .kunlungr.com
 .mokahr.com
 .chinahr.com
@@ -4532,8 +4609,10 @@ ocsp.globalsign.com
 .opstatics.com
 .segwayrobotics.com
 .jet-logistics.com
+.udeskcs.com
 .aliyuncs.com
 .taodocs.com
+.iflydocs.com
 .heytapcs.com
 .volcpcs.com
 .commonpcs.com
@@ -4842,6 +4921,7 @@ ocsp.globalsign.com
 .lanzous.com
 .jdcloudstatus.com
 .maimemostatus.com
+.aifuwus.com
 .volclivedvs.com
 .volcfcdndvs.com
 .ourdvs.com
@@ -4853,10 +4933,12 @@ ocsp.globalsign.com
 .chinanews.com
 .dutenews.com
 .nanyuenews.com
+.nfnews.com
 .cbinews.com
 .anhuinews.com
 .landiannews.com
 .kankannews.com
+.caiwennews.com
 .qingdaonews.com
 .donews.com
 .jztvnews.com
@@ -4895,6 +4977,7 @@ ocsp.globalsign.com
 .douyinact.com
 .byteacct.com
 .xsgtvacct.com
+.kingdeect.com
 .urselect.com
 .komect.com
 .mojidict.com
@@ -4959,6 +5042,7 @@ ocsp.globalsign.com
 .ccrgt.com
 .9ht.com
 .sofreight.com
+.yeelight.com
 .variflight.com
 .sunlife-everbright.com
 .everbright.com
@@ -5021,6 +5105,7 @@ dl.ubnt.com
 .coffee-iot.com
 .tencentcloud-aiot.com
 .vertciot.com
+.yundeeiot.com
 .jingheiot.com
 .skyworthiot.com
 .hikiot.com
@@ -5032,7 +5117,9 @@ dl.ubnt.com
 .52ppt.com
 .777ppt.com
 .ucppt.com
+.lfppt.com
 .ypppt.com
+.tukuppt.com
 .fn-mart.com
 .aamsmart.com
 .knewsmart.com
@@ -5158,6 +5245,7 @@ dl.ubnt.com
 .114menhu.com
 .laohu.com
 .sohu.com
+.xueshu.com
 .hongshu.com
 .xiaohongshu.com
 .3songshu.com
@@ -5329,6 +5417,7 @@ dl.ubnt.com
 .lovestu.com
 .antutu.com
 .eduu.com
+.manjuu.com
 .lanzouu.com
 .eduuu.com
 .vzuu.com
@@ -5354,6 +5443,7 @@ dl.ubnt.com
 .anav.com
 .wondercv.com
 .bdtjrcv.com
+.d1ev.com
 .tenant-zone-dev.com
 .doubao-dev.com
 .veefdev.com
@@ -5363,6 +5453,7 @@ dl.ubnt.com
 .vemarsdev.com
 .jintdev.com
 .alipaydev.com
+.touchev.com
 .xiaomiev.com
 .chaoxingv.com
 .viviv.com
@@ -5416,6 +5507,7 @@ dl.ubnt.com
 .nzbdw.com
 .obricclouddw.com
 .womendedw.com
+.cnledw.com
 .giftatdw.com
 .zgsydw.com
 .csbew.com
@@ -5439,6 +5531,7 @@ dl.ubnt.com
 .ahcjw.com
 .dyhjw.com
 .xkw.com
+.wykw.com
 .4399dmw.com
 .bblmw.com
 .chinacow.com
@@ -5451,6 +5544,7 @@ dl.ubnt.com
 .xeknow.com
 .uiwow.com
 .chinaqw.com
+.lmtw.com
 .lanzouw.com
 .faw-vw.com
 .dzwww.com
@@ -5486,11 +5580,13 @@ dl.ubnt.com
 .frp-mix.com
 .172mix.com
 .pipix.com
+.iflypix.com
 .frp-six.com
 .maitix.com
 .dcdkjx.com
 .wjx.com
 .jtjms-mx.com
+.dramx.com
 .tanx.com
 .dl.eccdnx.com
 .321fenx.com
@@ -5538,13 +5634,16 @@ dl.ubnt.com
 .3839pay.com
 .hnapay.com
 .chinapay.com
+.occpay.com
 .jdpay.com
+.kingdeepay.com
 .heepay.com
 .yeepay.com
 .ysepay.com
 .gifpay.com
 .shengpay.com
 .hmhpay.com
+.yohipay.com
 .alipay.com
 .helipay.com
 .bilibilipay.com
@@ -5584,6 +5683,7 @@ dl.ubnt.com
 .ffbuddy.com
 .akspeedy.com
 .szhdy.com
+.jdy.com
 .frp-key.com
 .southmoney.com
 .eastmoney.com
@@ -5620,12 +5720,14 @@ dl.ubnt.com
 .baikemy.com
 .feiniaomy.com
 .bkeconomy.com
+.nfzmy.com
 .frp-any.com
 .sony.com
 .frp-boy.com
 .youboy.com
 .ejoy.com
 .cozedeploy.com
+.kdfpy.com
 .anytocopy.com
 .soulteary.com
 .burningvocabulary.com
@@ -5667,11 +5769,14 @@ dl.ubnt.com
 .lanzouy.com
 .moonvy.com
 .sslawy.com
+.gwy.com
 .auxwy.com
 .xywy.com
+.kdzwy.com
 .1958xy.com
 .kdgalaxy.com
 gstore.val.manlaxy.com
+.bigdataxy.com
 .dxy.com
 .gdjdxy.com
 .tencentproxy.com
@@ -6531,6 +6636,7 @@ time.izatcloud.net
 .aliwx.net
 .ckxx.net
 .newyx.net
+.mipay.net
 .unionpay.net
 .chinaunionpay.net
 .oray.net

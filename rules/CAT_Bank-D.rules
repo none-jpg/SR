@@ -115,12 +115,14 @@ DOMAIN-SUFFIX,fbank.com
 DOMAIN-SUFFIX,ibangbank.com
 DOMAIN-SUFFIX,suningbank.com
 DOMAIN-SUFFIX,cmbwinglungbank.com
+DOMAIN-SUFFIX,aibank.com
 DOMAIN-SUFFIX,ymbank.com
 DOMAIN-SUFFIX,yillionbank.com
 DOMAIN-SUFFIX,bocfullertonbank.com
 DOMAIN-SUFFIX,newupbank.com
 DOMAIN-SUFFIX,shrbank.com
 DOMAIN-SUFFIX,wxsbank.com
+DOMAIN-SUFFIX,suzhoubank.com
 DOMAIN-SUFFIX,xwbank.com
 DOMAIN-SUFFIX,csxbank.com
 DOMAIN-SUFFIX,icbc-uk.com
@@ -164,6 +166,7 @@ DOMAIN-SUFFIX,icbcnz.com
 DOMAIN-SUFFIX,cup62.cn
 DOMAIN-SUFFIX,8008205555.cn
 DOMAIN-SUFFIX,cmbchina.cn
+DOMAIN-SUFFIX,jsbchina.cn
 DOMAIN-SUFFIX,bocichina.cn
 DOMAIN-SUFFIX,ccb.cn
 DOMAIN-SUFFIX,boccfc.cn
@@ -177,6 +180,7 @@ DOMAIN-SUFFIX,cnkidoi.cn
 DOMAIN-SUFFIX,chndoi.cn
 DOMAIN-SUFFIX,ms-bank.cn
 DOMAIN-SUFFIX,kshbank.cn
+DOMAIN-SUFFIX,citicaibank.cn
 DOMAIN-SUFFIX,wegobank.cn
 DOMAIN-SUFFIX,mybank.cn
 DOMAIN-SUFFIX,cmburl.cn
@@ -184,8 +188,10 @@ DOMAIN-SUFFIX,unionpayintl.cn
 DOMAIN-SUFFIX,bankcomm.cn
 DOMAIN-SUFFIX,95588.com.cn
 DOMAIN-SUFFIX,icbcmanila.com.cn
+DOMAIN-SUFFIX,abchina.com.cn
 DOMAIN-SUFFIX,cgbchina.com.cn
 DOMAIN-SUFFIX,bocichina.com.cn
+DOMAIN-SUFFIX,nbcb.com.cn
 DOMAIN-SUFFIX,ccb.com.cn
 DOMAIN-SUFFIX,njcb.com.cn
 DOMAIN-SUFFIX,spdb.com.cn
@@ -205,6 +211,8 @@ DOMAIN-SUFFIX,wuxizazhi.com.cn
 DOMAIN-SUFFIX,chndoi.com.cn
 DOMAIN-SUFFIX,onebank.com.cn
 DOMAIN-SUFFIX,citibank.com.cn
+DOMAIN-SUFFIX,crbank.com.cn
+DOMAIN-SUFFIX,hsbank.com.cn
 DOMAIN-SUFFIX,citic-prudential.com.cn
 DOMAIN-SUFFIX,cup.com.cn
 DOMAIN-SUFFIX,icbccs.com.cn
